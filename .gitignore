@@ -1,0 +1,43 @@
+# Root .gitignore for College Finder
+# Ignore virtual environments
+.venv/
+venv/
+college_finder_backend/venv/
+college_finder_backend/env/
+college_finder_backend/.venv/
+
+# Ignore Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ignore frontend dependencies
+college_finder_frontend/node_modules/
+college_finder_frontend/dist/
+college_finder_frontend/dist-ssr/
+college_finder_frontend/*.local
+
+# Ignore environment variables (sensitive data)
+.env
+college_finder_backend/.env
+college_finder_frontend/.env
+
+# Ignore editor settings
+.vscode/
+.idea/
+*.suo
+*.sln
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore large data files (optional, but good practice if not needed in git)
+*.xlsx
+*.db
+*.sqlite3
+
+# Ignore linter-specific output
+pyright.txt
+inspect_output.txt
